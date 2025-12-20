@@ -56,7 +56,7 @@ performance across user-facing pages.
 ---
 
 ## 🌐 Connect with Me  
-- [LinkedIn](https://www.linkedin.com/in/okan-cem-35858428b/)  
+- [LinkedIn](https://www.linkedin.com/in/okan-cem/)  
 - [Email](mailto:okancem1122@gmail.com)  
 - [Portfolio Project: Eduyemek](https://eduyemek.com/)  
 - [Portfolio Project: Daphne Dragonfly](https://daphnedragonfly.com/)  
